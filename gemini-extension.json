@@ -1,0 +1,10 @@
+{
+  "name": "qualia-wavelength",
+  "version": "1.0.0",
+  "description": "Set up and manage an AI phone receptionist (Hindi and English) for your business: create agents, update greeting, hours and FAQs, set up call forwarding, check call logs and credits.",
+  "mcpServers": {
+    "qualia-wavelength": {
+      "httpUrl": "https://chatgpt-voice.qualiabits.com/mcp"
+    }
+  }
+}
